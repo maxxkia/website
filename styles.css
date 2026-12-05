@@ -252,6 +252,122 @@ h3 {
   margin-top: 0.1rem;
 }
 
+/* Timeline (year rail) */
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.year {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  column-gap: 1.75rem;
+}
+
+.year-label {
+  position: sticky;
+  top: 1.25rem;
+  align-self: start;
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  text-align: right;
+  color: var(--fg-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.year-body {
+  position: relative;
+  border-left: 1px solid var(--border);
+  padding: 0 0 2.75rem 1.75rem;
+}
+
+.year-body::before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 0.5rem;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--accent);
+}
+
+.year:last-child .year-body {
+  padding-bottom: 0;
+}
+
+.org {
+  margin: 0 0 0.75rem;
+  padding-top: 0.2rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+.milestone + .org {
+  margin-top: 1.75rem;
+}
+
+.milestone {
+  margin-bottom: 1.4rem;
+}
+
+.milestone:last-child {
+  margin-bottom: 0;
+}
+
+.milestone p {
+  margin: 0.2rem 0 0;
+}
+
+.metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  margin: 0.8rem 0 0;
+}
+
+.metrics dt {
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.metrics dd {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--fg-muted);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+}
+
+.tags li {
+  font-size: 0.75rem;
+  line-height: 1.5;
+  padding: 0 0.55rem;
+  border: 1px solid var(--tech-border);
+  border-radius: 999px;
+  color: var(--fg-muted);
+}
+
 /* Narrow screens: collapse the tech sidebar below the role body */
 
 @media (max-width: 720px) {
@@ -302,6 +418,19 @@ h3 {
   .skills dt:first-child {
     margin-top: 0;
   }
+
+  .year {
+    grid-template-columns: 3.4rem minmax(0, 1fr);
+    column-gap: 1rem;
+  }
+
+  .year-label {
+    font-size: 0.95rem;
+  }
+
+  .year-body {
+    padding-left: 1.2rem;
+  }
 }
 
 @media print {
@@ -310,4 +439,6 @@ h3 {
   body { background: #fff; }
   .page { max-width: none; padding: 0; }
   h2, h3 { break-after: avoid; }
+  .year-label { position: static; }
+  .milestone { break-inside: avoid; }
 }
