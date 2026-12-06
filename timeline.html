@@ -100,6 +100,46 @@
           <div class="year-body">
             <p class="org"><a href="https://www.kleinanzeigen.de/" rel="noopener">Kleinanzeigen</a> · Staff Software Engineer, Trust &amp; Safety</p>
             <article class="milestone">
+              <h3>Incident leadership</h3>
+              <p>Led the response to multiple incidents from detection through post-mortem. Followed through on fixes to both the systems and the processes so the systems became more resilient.</p>
+              <ul class="tags"><li>Incident management</li><li>Post-mortems</li></ul>
+            </article>
+            <article class="milestone">
+              <h3>SLOs for the Trust area</h3>
+              <p>Defined SLOs for every critical use case in the Trust area to make operational health visible. They cover user-facing use cases such as ad listing classification health and latency and login health, and internal ones such as the health and latency of content moderation tooling. A weekly SLO review has been in place ever since.</p>
+              <ul class="tags"><li>SLOs</li><li>Prometheus</li><li>Grafana</li></ul>
+            </article>
+            <article class="milestone">
+              <h3>Fixing metric series fan-out</h3>
+              <p>As part of the operational excellence work, found and investigated a case where histogram metrics were multiplying the number of metric series. Presented the findings and a proposed fix to the Backend guild. The fix cut metric series 9×, lowering the processing load and cost of metrics storage.</p>
+              <dl class="metrics">
+                <div><dt>9×</dt><dd>fewer metric series</dd></div>
+              </dl>
+              <ul class="tags"><li>Prometheus</li><li>Observability</li></ul>
+            </article>
+            <article class="milestone">
+              <h3>Fraud checks in verification &amp; purchases</h3>
+              <p>Added fraud activity checks to the account verification step and to the “Make offer” and “Direct buy” purchase flows.</p>
+              <ul class="tags"><li>Java</li><li>Fraud prevention</li></ul>
+            </article>
+            <article class="milestone">
+              <h3>Conversation flag moderation</h3>
+              <p>Led the project that built a new system to process conversations reported by users and give the customer support team tools to moderate them. The system connects several teams and stakeholders: Chat, Customer Support, Customer Trust Relations, and Data &amp; Analytics.</p>
+              <ul class="tags"><li>Java</li><li>Kafka</li><li>Content moderation</li></ul>
+            </article>
+            <article class="milestone">
+              <h3>From one team to a business area</h3>
+              <p>The trust &amp; safety team grew into the Trust business area with three teams. Onboarded the new teams to the Trust area's tech stack, architecture and established standards.</p>
+              <dl class="metrics">
+                <div><dt>1 → 3</dt><dd>teams</dd></div>
+              </dl>
+            </article>
+            <article class="milestone">
+              <h3>AWS migration, phase two</h3>
+              <p>Led the second phase of the AWS migration, moving the rest of the trust &amp; safety team's workloads to AWS. Several mission-critical Kubernetes services, Kafka topics and databases were migrated with no visible downtime.</p>
+              <ul class="tags"><li>AWS</li><li>Kubernetes</li><li>Kafka</li></ul>
+            </article>
+            <article class="milestone">
               <h3>Operational excellence</h3>
               <p>Defined SLOs, tracked and reduced cloud costs, and set up efficient incident-handling processes across the trust-platform teams.</p>
               <ul class="tags"><li>SLOs</li><li>Prometheus</li><li>Grafana</li><li>AWS cost</li></ul>
