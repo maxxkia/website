@@ -32,6 +32,41 @@
           <div class="year-body">
             <p class="org"><a href="https://www.kleinanzeigen.de/" rel="noopener">Kleinanzeigen</a> · Staff Software Engineer, Trust &amp; Safety</p>
             <article class="milestone">
+              <h3>Decision list system</h3>
+              <p>Led development of the decision list system, which replaces the earlier separate blocklists. It is extensible, so decision lists can be created for different entities such as email addresses, phone numbers and web domains. It also classifies entries in detail, while the old system could only mark entries as blocked.</p>
+              <ul class="tags"><li>Java</li><li>Kafka</li><li>Fraud prevention</li></ul>
+            </article>
+            <article class="milestone">
+              <h3>Documentation system for the Trust business area</h3>
+              <p>Set up a documentation system to improve onboarding, knowledge sharing between teams and incident handling. It includes C4 architecture diagrams, ADRs, team conventions and process documentation. An automated compliance report shows how well each team's repositories follow the documentation template.</p>
+              <ul class="tags"><li>C4 model</li><li>ADRs</li><li>Automation</li></ul>
+            </article>
+            <article class="milestone">
+              <h3>Monolith extraction: listing activation &amp; deletion</h3>
+              <p>Moved the logic for activating and deleting ad listings out of the legacy monolith and into the new microservice architecture.</p>
+              <ul class="tags"><li>Java</li><li>Microservices</li><li>Kafka</li></ul>
+            </article>
+            <article class="milestone">
+              <h3>Agentic coding infrastructure</h3>
+              <p>Built shared agentic coding infrastructure for the Trust business area: GitHub Actions, agent skills and plugins. It includes a Claude Code review action with a tuned system prompt and a common review prompt, shared Claude context that syncs automatically from team repositories, and several other automations.</p>
+              <ul class="tags"><li>Claude Code</li><li>OpenCode</li><li>GitHub Actions</li><li>Agent skills</li></ul>
+            </article>
+            <article class="milestone">
+              <h3>Agentic coding sessions for TNS Ampelmann</h3>
+              <p>Ran agentic coding sessions for the TNS Ampelmann team and demonstrated workflows with Claude Code and OpenCode.</p>
+              <ul class="tags"><li>Claude Code</li><li>OpenCode</li></ul>
+            </article>
+            <article class="milestone">
+              <h3>Company-wide end-to-end test suite</h3>
+              <p>Created a new end-to-end test suite for the company. It covers use cases from all teams and can run in the CI pipelines of microservices across the company.</p>
+              <ul class="tags"><li>E2E testing</li><li>CI/CD</li><li>GitHub Actions</li></ul>
+            </article>
+            <article class="milestone">
+              <h3>Distributed tracing across the Trust domain</h3>
+              <p>Enabled tracing in every service of the Trust domain, then presented the tracing setup and Honeycomb to the teams.</p>
+              <ul class="tags"><li>Tracing</li><li>Honeycomb</li></ul>
+            </article>
+            <article class="milestone">
               <h3>Agentic coding across the trust platform</h3>
               <p>Organised agentic coding sessions for the trust-platform teams and set up the shared parts of the team's agentic coding workflow.</p>
               <ul class="tags"><li>Claude Code</li><li>GitHub Copilot</li><li>OpenCode</li></ul>
