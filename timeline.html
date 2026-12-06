@@ -67,6 +67,16 @@
               <ul class="tags"><li>Java</li><li>Microservices</li><li>Kafka</li></ul>
             </article>
             <article class="milestone">
+              <h3>Taxonomy system: live in production for ad listings</h3>
+              <p>In production, the taxonomy system classifies around 2 million ad listing updates a day and decides 98.4% of them automatically; the rest go to manual review.</p>
+              <dl class="metrics">
+                <div><dt>~2M</dt><dd>listing updates / day</dd></div>
+                <div><dt>5 s</dt><dd>p99 latency</dd></div>
+                <div><dt>98.4%</dt><dd>decided automatically</dd></div>
+              </dl>
+              <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>MySQL</li><li>Cassandra</li></ul>
+            </article>
+            <article class="milestone">
               <h3>Agentic coding infrastructure</h3>
               <p>Built shared agentic coding infrastructure for the Trust business area: GitHub Actions, agent skills and plugins. It includes a Claude Code review action with a tuned system prompt and a common review prompt, shared Claude context that syncs automatically from team repositories, and several other automations.</p>
               <ul class="tags"><li>Claude Code</li><li>OpenCode</li><li>GitHub Actions</li><li>Agent skills</li></ul>
@@ -90,16 +100,6 @@
               <h3>Distributed tracing across the Trust domain</h3>
               <p>Enabled tracing in every service of the Trust domain, then presented the tracing setup and Honeycomb to the teams.</p>
               <ul class="tags"><li>Tracing</li><li>Honeycomb</li></ul>
-            </article>
-            <article class="milestone">
-              <h3>Taxonomy system: live in production</h3>
-              <p>In production, the taxonomy system classifies around 2 million ad listing updates a day and decides 98.4% of them automatically; the rest go to manual review.</p>
-              <dl class="metrics">
-                <div><dt>~2M</dt><dd>listing updates / day</dd></div>
-                <div><dt>5 s</dt><dd>p99 latency</dd></div>
-                <div><dt>98.4%</dt><dd>decided automatically</dd></div>
-              </dl>
-              <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>MySQL</li></ul>
             </article>
           </div>
         </li>
